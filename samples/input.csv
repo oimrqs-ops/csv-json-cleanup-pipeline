@@ -1,0 +1,7 @@
+name,email,status,amount,submitted_at
+" ana silva ",ANA@example.COM,Done,"$120.5",2026-04-01
+"Bob Stone",bob@example.com,new,75,04/02/2026
+"Duplicate Bob",BOB@example.com,complete,75,04/02/2026
+"Missing Email",,pending,30,2026-04-03
+"Bad Amount",bad@example.com,open,abc,2026-04-04
+"Bad Date",date@example.com,open,50,not-a-date
