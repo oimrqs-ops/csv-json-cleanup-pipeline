@@ -50,3 +50,11 @@ out/cleanup-report.md
 This pipeline uses only the Python standard library. It is meant as a clear
 first-pass pattern, not a full ETL platform. For client work, I would adapt the
 schema, validation rules, and report format to the actual import target.
+
+## OIMRQS Ops Context
+
+This repo is part of the OIMRQS Ops public proof shelf: focused programming and technical-ops work across web, internal tools, automations, data cleanup, dashboards, APIs, webhooks, QA and handoff.
+
+- Site: https://oimrqs-ops.x9kqz.uk/
+- Portfolio: https://oimrqs-ops.x9kqz.uk/portfolio/
+- Proof library: https://oimrqs-ops.x9kqz.uk/proof/
